@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+.smeagol_library/
+.smeagol_recent/
+cache.db*
+*_cache.*
+.venv/
