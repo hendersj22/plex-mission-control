@@ -41,6 +41,40 @@ body {
     opacity: 1;
 }
 
+/* RESPONSIVE NAVBAR STYLES */
+@media (max-width: 991.98px) {
+    /* DO NOT manually hide .navbar-collapse here! 
+      Bootstrap automatically handles hiding/showing and the smooth drop-down animation.
+    */
+    
+    /* Adjust brand padding on mobile */
+    .navbar-brand {
+        padding-left: 1rem !important;
+    }
+    
+    /* Adjust nav links for vertical stacking on mobile */
+    .nav-link-studio {
+        padding: 0.8rem 1rem !important; /* Added vertical padding so stacked links aren't squished */
+        border-bottom: 1px solid #2A2A2A; /* Optional: adds a nice dark separator line between links */
+    }
+
+    /* Remove the bottom border from the last link so it looks clean */
+    .navbar-nav .nav-link-studio:last-child {
+        border-bottom: none;
+    }
+    
+    /* Style the hamburger button */
+    .navbar-toggler {
+        border: none !important;
+        padding: 0.5rem 1rem !important;
+    }
+    
+    /* Your custom white-line SVG (Looks great!) */
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.6%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='m4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    }
+}
+
 /* 3. CARDS & STUDIO TABLES */
 .card, .table, .table-striped > tbody > tr:nth-of-type(odd) {
     background-color: #1A1A1A !important; /* Slightly lighter depth */
